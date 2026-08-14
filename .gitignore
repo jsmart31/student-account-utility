@@ -1,0 +1,18 @@
+# Build output
+dist/
+*.exe
+*.msi
+*.zip
+
+# Operational input and logs
+*.csv
+*.log
+*.transcript
+Account-Disable-Move-*.txt
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
